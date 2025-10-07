@@ -1,23 +1,11 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>New Contact Form</title>
+@extends('layouts.app')
+
+@section('css')
     <link rel="stylesheet"  href="{{ asset('css/index.css')}}">
-</head>
+@endsection
 
 
-<body>
-    <header class="header">
-        <div class="header__inner">
-            <a class="header__logo" href="/">
-            New Contact Form
-            </a>
-        </div>
-    </header>
-    
-    <main>
+@section('content')
         <div class="main__content__all">
             <div class=main__title>
                 <h2 class="main__title__text">お問い合わせ</h2>
@@ -96,7 +84,4 @@
                 </div>
             </form>
         </div>
-    </main>
-
-</body>
-</html>
+@endsection
